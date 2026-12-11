@@ -17,7 +17,7 @@ An index of my projects, with what each one does and what it's built with.
 | :--- | :--- | :--- |
 | [Derivative Calculator](https://github.com/Viren286/Derivative_Calculator) | Symbolic differentiation engine (product, quotient, chain and power rules) with a calculator-style GUI | Python, Tkinter |
 | [Linear Algebra Project](https://github.com/Viren286/Linear_Algebra_Project) | RREF solver for any linear system: detects no, unique or infinitely many solutions and prints the general solution | Python, NumPy |
-| [Probability & Statistics Simulations](https://github.com/Viren286/Probability-And-Statistics-Simulations) | Simulations of Binomial → Poisson convergence, the law of large numbers and the central limit theorem | Python, Jupyter |
+| [Probability & Statistics Simulations](https://github.com/Viren286/Probability-And-Statistics-Simulations) | Brief for simulating Binomial → Poisson convergence, the law of large numbers and the CLT (notebook not uploaded yet) | Python, Jupyter |
 
 ## Tools & automation
 
